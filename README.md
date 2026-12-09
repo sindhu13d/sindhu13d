@@ -44,7 +44,7 @@ Hi, I'm **Sindhu Dilli** 👋, a B.Tech student in **Artificial Intelligence and
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,cpp,html,css,js&amp;theme=dark" alt="Languages" />
+<img src="https://example.com/api?name=Sindhu&amp;color=orange"/>
 
 **AI / ML / Data**
 
